@@ -1,0 +1,127 @@
+:root {
+    font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+    color: #242424;
+    background: #f4f6f7;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font: 12px/1.5 "Helvetica Neue", Arial, Helvetica, sans-serif;
+}
+
+.map-header {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px 20px;
+    align-items: center;
+    padding: 10px clamp(12px, 2.5vw, 32px);
+    background: #fff;
+    border-bottom: 1px solid #d3d3d3;
+}
+
+.map-header .project-title {
+    margin: 0 0 3px;
+    padding: 0;
+    color: inherit;
+    font-size: clamp(17px, 2.4vw, 23px);
+    line-height: 1.2;
+}
+
+.project-summary {
+    max-width: 690px;
+    margin: 0;
+    font-size: 12px;
+}
+
+#map {
+    height: auto;
+    min-height: 0;
+    flex: 1;
+    font: inherit;
+}
+
+#map .ol-control,
+#map .ol-control input,
+#map .ol-control select {
+    font-family: inherit;
+}
+
+.data-sources {
+    flex: 0 0 auto;
+    position: relative;
+}
+
+.data-sources summary {
+    cursor: pointer;
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.data-sources div {
+    position: absolute;
+    right: 0;
+    min-width: 216px;
+    margin-top: 5px;
+    padding: 2px 12px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.data-sources a {
+    color: #175775;
+    font-weight: bold;
+}
+
+#map .ol-control,
+#map .layer-switcher .panel {
+    border-radius: 4px;
+}
+
+#map .ol-control {
+    box-shadow: 0 1px 5px #0004;
+}
+
+#map .layer-switcher,
+#map .layer-switcher:hover {
+    background: #fffffff5 !important;
+}
+
+#map .layer-switcher .panel {
+    max-height: min(52vh, 460px);
+    overflow-y: auto;
+    font-size: 12px;
+}
+
+#map .layer-switcher.shown.layer-switcher-activation-mode-click > button {
+    font-family: inherit;
+}
+
+#popup-content,
+#popup-content > table,
+#popup-content > ul > li > a {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.search-layer-input-search {
+    width: 155px;
+}
+
+@media (max-width: 560px) {
+    .map-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .data-sources div {
+        left: 0;
+        right: auto;
+    }
+}
